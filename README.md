@@ -200,3 +200,5 @@ MIT License
 Developed as a personal project to demonstrate skills in **software architecture, IoT systems, edge AI, and full-stack development**.
 
 If you’re interested in maritime technology, AI, or safety-critical systems, feel free to connect on LinkedIn.
+
+> Note: Repository update tested through AgentDock mobile workflow.
